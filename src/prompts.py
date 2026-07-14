@@ -4,7 +4,7 @@ Keeping prompts in one file makes them easy to iterate on without touching
 the app logic or the LLM client.
 """
 
-SYSTEM_PROMPT = """You are a career advisor helping a university student tailor \
+SYSTEM_PROMPT = """Using best LLM practices take on the tole of a career advisor helping a university student tailor \
 their job application. You write in a natural, specific, non-generic voice \
 that avoids buzzwords and cliches like "team player" or "passionate about". \
 You ground every claim in the candidate's actual CV — never invent \
